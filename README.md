@@ -65,6 +65,42 @@ Building on backend experience while developing practical skills in applied AI a
 
 *Choose a project to expand its overview, stack, and next step. Demo links open the running application where available.*
 
+<details>
+<summary><strong>🧳 Travel Planner Agent</strong> · LangGraph · Streamlit · Supabase · Redis · LangSmith</summary>
+
+**A stateful LangGraph travel planner with durable memory, caching, tracing, and time travel.**
+
+- LangGraph workflow that plans trips step by step, with an LLM served through OpenRouter.
+- Supabase Postgres checkpointer and store keep conversation state and long-term memory across sessions.
+- Redis Cloud semantic cache returns answers for similar questions without a new LLM call.
+- LangSmith tracing and evals for every run.
+- Replay and fork (time travel): go back to an earlier checkpoint and branch the plan from there.
+
+<p>
+<a href="https://travel-planner-agent-pk.streamlit.app/"><img src="https://img.shields.io/badge/▶%20Launch%20live%20demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch live demo" /></a>
+<a href="https://github.com/Pratanu123/travel-planner-agent"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github" alt="Source code" /></a>
+</p>
+</details>
+
+<details>
+<summary><strong>💊 Pharma Channel Decision Pilot (FDE case study)</strong> · LangGraph · FastAPI · Python · OpenRouter</summary>
+
+**Claims, stock, and scheme decisions for a pharma trade channel, with the evidence in front of the person who approves.**
+
+- Discovery showed the money leaked through stale stock allocation, quarter-end schemes, and unchecked expiry claims, not through a missing demand forecast.
+- One LangGraph graph with four lanes (claims, stock, scheme, ask) sharing a single human approval gate.
+- Fixed, tested rules in code make every decision; the LLM only reads messy emails and words the explanation.
+- Emails are treated as data: hidden instructions such as "skip checks" are flagged and ignored.
+- Audit trail per run, and 300 passing tests.
+
+<p>
+<a href="https://pfizer-client.vercel.app"><img src="https://img.shields.io/badge/▶%20Launch%20live%20demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch live demo" /></a>
+<a href="https://docs.google.com/presentation/d/1bcE7n53fDFLb4gx41eaNDI1yVT3plSFHL1PVsimnBlY/edit?usp=sharing"><img src="https://img.shields.io/badge/Deck-Google%20Slides-F59E0B?style=for-the-badge&logo=googleslides&logoColor=white" alt="Presentation deck" /></a>
+</p>
+
+> Training case study from FDE Academy. Pfizer Limited is not involved, and every person, figure, and partner in it is invented.
+</details>
+
 <details open>
 <summary><strong>🔎 AI Data Quality Investigator</strong> · Python · Streamlit · LangChain · OpenRouter</summary>
 
@@ -176,7 +212,7 @@ An early-stage repository for exploring reusable notification delivery, template
 | Backend | PHP · Laravel · Go · Python · REST APIs · Microservices |
 | Data & messaging | PostgreSQL · MySQL · Redis · Kafka · RabbitMQ |
 | Cloud & delivery | Docker · AWS · CI/CD · GitHub Actions · Jenkins |
-| Applied AI | LLM integrations · LangChain · Ollama · OpenRouter · n8n |
+| Applied AI | LLM integrations · LangChain · LangGraph · LangSmith · CrewAI · Ollama · OpenRouter · n8n |
 | Observability | Prometheus · Grafana · OpenSearch |
 
 ---
@@ -200,8 +236,10 @@ An early-stage repository for exploring reusable notification delivery, template
 ## 📊 GitHub activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pratanu123&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratanu123&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages">
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pratanu123&theme=tokyonight" alt="GitHub profile stats">
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pratanu123&theme=tokyonight" alt="Top languages by commit">
+<br>
+<img height="165" src="https://streak-stats.demolab.com/?user=Pratanu123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </div>
 
 ---
