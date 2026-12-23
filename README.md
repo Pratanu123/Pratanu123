@@ -1,256 +1,92 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/one-line-dark.svg">
+  <img src="assets/one-line-light.svg" width="100%" alt="One pen line drawing itself: a tangled scribble becomes a server, then a person signing, then a tick. Captions read: the messy bit, code decides, a person signs, it ships.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:4338CA,100:06B6D4&height=220&section=header&text=Pratanu%20Khajanchi&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Backend%20Engineering%20%E2%80%A2%20Applied%20AI%20%E2%80%A2%20FDE&descAlignY=57&descSize=17" width="100%" alt="Pratanu Khajanchi — Backend Engineering, Applied AI, FDE" />
+# Hi, I'm Pratanu.
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+reliable+backend+systems;Learning+to+ship+AI+into+real+workflows;Exploring+Forward+Deployed+Engineering;From+customer+problem+to+production+solution"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+reliable+backend+systems;Learning+to+ship+AI+into+real+workflows;Exploring+Forward+Deployed+Engineering;From+customer+problem+to+production+solution" alt="Animated engineering tagline" /></a>
+I'm a backend engineer and engineering lead. For 8+ years I've built APIs and distributed systems for insurance, property and education products, with PHP, Laravel, Go and Python.
 
-<a href="https://www.linkedin.com/in/pratanu-khajanchi-003aa6140/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Pratanu123?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
-<a href="https://pratanu-ai-data-quality-investigator.streamlit.app/"><img src="https://img.shields.io/badge/Live-Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo" /></a>
+Now I'm learning to put AI into real workflows. The drawing above is roughly how I like to build it: let the model read the messy input, let plain code make the decision, and have a person sign off on anything that matters.
 
-</div>
+I'm studying FDE and Applied AI at IIT Madras and Forward Deployed Engineering at FDE Academy. The easiest place to reach me is [LinkedIn](https://www.linkedin.com/in/pratanu-khajanchi/).
 
----
+## Two to look at first
 
-## 👋 About me
-
-I'm a backend engineer and engineering lead with **8+ years of experience** building APIs, distributed systems, and production-facing platforms across InsurTech, PropTech, and EdTech.
-
-I work across architecture, implementation, deployment, and observability. I'm now deliberately expanding into **Forward Deployed Engineering (FDE) and Applied AI**—connecting customer problems, software engineering, and AI-enabled workflows.
-
-- 🧱 **Strong foundation:** PHP, Laravel, Go, Python, APIs, microservices, event-driven systems
-- 🤖 **Building toward:** Applied AI, LLM-powered workflows, automation, and customer-facing solution delivery
-- 🎯 **What I value:** useful software, reliable systems, clear trade-offs, and measurable outcomes
-
----
-
-## 🎓 Learning journey — currently in progress
-
-<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://travel-planner-agent-pk.streamlit.app/"><img src="assets/travel-planner.gif" width="100%" alt="Animated architecture: a request moves through Streamlit, the Redis cache, a LangGraph agent and its tools, Postgres and LangSmith"></a>
 
-### 🧭 Forward Deployed Engineering
-**FDE Academy**
+**[Travel planner](https://github.com/Pratanu123/travel-planner-agent)**
 
-`IN PROGRESS`
+Plans a trip in chat and remembers how you like to travel. Changed your mind? Go back to an earlier message, edit it, and compare both plans.
 
-Learning to connect technical implementation with customer context, solution discovery, workflow design, and end-to-end delivery.
+LangGraph, Postgres, Redis. [Try it](https://travel-planner-agent-pk.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://pfizer-client.vercel.app"><img src="assets/pharma-pilot.gif" width="100%" alt="Animated architecture: a claim email is parsed, goes through five policy checks and a decision in code, then stops at an approval gate"></a>
 
-### 🧠 FDE & Applied AI
-**PGP course — IIT Madras (IITM)**
+**Pharma claims pilot**
 
-`IN PROGRESS`
+Reads a stockist's email, checks the claim against trade policy, and shows the evidence for its recommendation. Unusual or high-value claims wait for a person.
 
-Building on backend experience while developing practical skills in applied AI and using AI to solve real-world problems.
+LangGraph, FastAPI. [Try it](https://pfizer-client.vercel.app) or [see the deck](https://docs.google.com/presentation/d/1bcE7n53fDFLb4gx41eaNDI1yVT3plSFHL1PVsimnBlY/edit?usp=sharing)
+
+<sub>An FDE Academy case study. Pfizer Limited is not involved, and all the data is invented.</sub>
 
 </td>
 </tr>
 </table>
-</div>
 
-**My learning loop**
+## The rest
 
-`Learn a concept` → `Build a small workflow` → `Apply it to a real problem` → `Document what worked`
+**AI**
 
-> Progress is intentionally shown as *in progress*, not as an invented percentage. I'll add concrete milestones as I complete them.
+- [Data quality investigator](https://github.com/Pratanu123/ai-data-quality-investigator) finds bad rows in a product catalog and suggests fixes you approve one by one. [Try it](https://pratanu-ai-data-quality-investigator.streamlit.app/)
+- [Ticket triage](https://github.com/Pratanu123/ticket-triage-rag) answers support tickets from the docs and passes the ones it isn't sure about to a person. Runs on local models.
+- [WhatsApp support bot](https://github.com/Pratanu123/whatsapp-chatbot-n8n) handles FAQs, order lookups and tickets in n8n.
+- [Inventory leak detector](https://github.com/Pratanu123/inventory-profit-leak-detector) has one agent audit the stock and another decide what to fix first.
 
----
+**Backend**
 
-## 🚀 Featured projects
+- [Notification engine](https://github.com/Pratanu123/notification-engine) keeps SMS, WhatsApp and email moving when a vendor goes down. Go, with mocked vendors.
+- [Lead scoring](https://github.com/Pratanu123/lead-scoring) scores CRM leads in background workers. Go and pgvector.
+- [Laravel SaaS boilerplate](https://github.com/Pratanu123/laravel-saas-boilerplate) is the multi-tenant setup, with roles and billing, that I'd start a new product from.
 
-*Choose a project to expand its overview, stack, and next step. Demo links open the running application where available.*
+## Toolbox
 
-<details>
-<summary><strong>🧳 Travel Planner Agent</strong> · LangGraph · Streamlit · Supabase · Redis · LangSmith</summary>
+<img src="https://skillicons.dev/icons?i=php,laravel,go,python,fastapi,react,postgres,mysql,redis,kafka,docker,aws,grafana,prometheus" alt="PHP, Laravel, Go, Python, FastAPI, React, PostgreSQL, MySQL, Redis, Kafka, Docker, AWS, Grafana, Prometheus">
 
-**A stateful LangGraph travel planner with durable memory, caching, tracing, and time travel.**
+<img src="assets/ai-tools.svg" alt="LangGraph, LangChain, LangSmith, Supabase, CrewAI, n8n, Ollama, OpenRouter, Streamlit">
 
-- LangGraph workflow that plans trips step by step, with an LLM served through OpenRouter.
-- Supabase Postgres checkpointer and store keep conversation state and long-term memory across sessions.
-- Redis Cloud semantic cache returns answers for similar questions without a new LLM call.
-- LangSmith tracing and evals for every run.
-- Replay and fork (time travel): go back to an earlier checkpoint and branch the plan from there.
+## On GitHub
 
-<p>
-<a href="https://travel-planner-agent-pk.streamlit.app/"><img src="https://img.shields.io/badge/▶%20Launch%20live%20demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch live demo" /></a>
-<a href="https://github.com/Pratanu123/travel-planner-agent"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github" alt="Source code" /></a>
-</p>
-</details>
-
-<details>
-<summary><strong>💊 Pharma Channel Decision Pilot (FDE case study)</strong> · LangGraph · FastAPI · Python · OpenRouter</summary>
-
-**Claims, stock, and scheme decisions for a pharma trade channel, with the evidence in front of the person who approves.**
-
-- Discovery showed the money leaked through stale stock allocation, quarter-end schemes, and unchecked expiry claims, not through a missing demand forecast.
-- One LangGraph graph with four lanes (claims, stock, scheme, ask) sharing a single human approval gate.
-- Fixed, tested rules in code make every decision; the LLM only reads messy emails and words the explanation.
-- Emails are treated as data: hidden instructions such as "skip checks" are flagged and ignored.
-- Audit trail per run, and 300 passing tests.
-
-<p>
-<a href="https://pfizer-client.vercel.app"><img src="https://img.shields.io/badge/▶%20Launch%20live%20demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch live demo" /></a>
-<a href="https://docs.google.com/presentation/d/1bcE7n53fDFLb4gx41eaNDI1yVT3plSFHL1PVsimnBlY/edit?usp=sharing"><img src="https://img.shields.io/badge/Deck-Google%20Slides-F59E0B?style=for-the-badge&logo=googleslides&logoColor=white" alt="Presentation deck" /></a>
-</p>
-
-> Training case study from FDE Academy. Pfizer Limited is not involved, and every person, figure, and partner in it is invented.
-</details>
-
-<details open>
-<summary><strong>🔎 AI Data Quality Investigator</strong> · Python · Streamlit · LangChain · OpenRouter</summary>
-
-**A data investigation workflow with deterministic validation and optional AI explanations.**
-
-- Profiles a CSV and flags data quality issues using explicit rules.
-- Explains selected findings with an optional LLM call.
-- Proposes conservative cleaning changes for human review; no guessed replacement values.
-- Keeps the source data unchanged and requires approval before applying proposals.
-
-<p>
-<a href="https://pratanu-ai-data-quality-investigator.streamlit.app/"><img src="https://img.shields.io/badge/▶%20Launch%20live%20demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch live demo" /></a>
-<a href="https://github.com/Pratanu123/ai-data-quality-investigator"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github" alt="Source code" /></a>
-</p>
-
-**Next milestone:** strengthen issue-level evidence, prompt version traceability, and approved-change export.
-</details>
-
-<details>
-<summary><strong>📦 Inventory Profit Leak Detector</strong> · CrewAI · Multi-Agent Workflow · OpenRouter</summary>
-
-A multi-agent inventory analysis workflow that reviews retail inventory data
-to identify potential profit leaks and operational risks.
-
-- **Inventory Auditor:** analyzes stock levels, recent sales, reorder points,
-  and lead times to identify overstock and stockout risks.
-- **Profit Analyst:** reviews the audit, assesses potential business impact,
-  and prioritizes recommendations.
-- Deployed to CrewAI AMP as a sequential multi-agent workflow.
-
-<p>
-<a href="https://github.com/Pratanu123/inventory-profit-leak-detector">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"
-alt="Source code" />
-</a>
-<a href="https://inventory-profit-leak-detector-eaa9d0fc-e1d-42410e8e.crewai.com">
-<img src="https://img.shields.io/badge/CrewAI%20AMP-Deployed-16A34A?style=for-the-badge"
-alt="CrewAI AMP deployment" />
-</a>
-</p>
-
-**Status:** Deployment is online;
-</details>
-
-<details>
-<summary><strong>✉️ WhatsApp Chat with n8n </strong> · n8n · AI Workflow · OpenRouter</summary>
-
-AI-powered WhatsApp support bot built with n8n, Meta WhatsApp Cloud API, and Supabase Postgres. Answers FAQs, checks order status, and manages support tickets using OpenRouter/OpenAI.
-
-<p>
-<a href="https://github.com/Pratanu123/whatsapp-chatbot-n8n">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"
-alt="Source code" />
-</a>
-</a>
-</p>
-</details>
-
-<details>
-<summary><strong>⚙️ AI Lead Scoring System</strong> · Go · PostgreSQL + pgvector · Redis</summary>
-
-A backend-focused lead-scoring project exploring asynchronous processing, vector search, authenticated APIs, job status updates, and observability.
-
-- Go API and worker architecture
-- PostgreSQL + pgvector and Redis
-- Docker, Prometheus, Grafana, and OpenSearch components
-
-<a href="https://github.com/Pratanu123/lead-scoring"><img src="https://img.shields.io/badge/Explore%20repository-181717?style=for-the-badge&logo=github" alt="Explore lead scoring repository" /></a>
-</details>
-
-<details>
-<summary><strong>🎫 Ticket Triage RAG</strong> · Python · FastAPI · Ollama · ChromaDB</summary>
-
-A self-hosted support-ticket triage workflow that retrieves knowledge-base context, classifies tickets with a local model, and escalates low-confidence cases for human review.
-
-- Local model workflow
-- Confidence-based escalation
-- PostgreSQL, OpenSearch, and observability components
-
-<a href="https://github.com/Pratanu123/ticket-triage-rag"><img src="https://img.shields.io/badge/Explore%20repository-181717?style=for-the-badge&logo=github" alt="Explore ticket triage repository" /></a>
-</details>
-
-<details>
-<summary><strong>🏗️ Laravel SaaS Boilerplate</strong> · PHP · Laravel · MySQL · Redis</summary>
-
-A multi-tenant SaaS starter covering tenant isolation, authentication, RBAC, a billing boundary, and API documentation.
-
-<a href="https://github.com/Pratanu123/laravel-saas-boilerplate"><img src="https://img.shields.io/badge/Explore%20repository-181717?style=for-the-badge&logo=github" alt="Explore Laravel SaaS repository" /></a>
-</details>
-
-<details>
-<summary><strong>📨 Notification Engine</strong> · Early stage</summary>
-
-An early-stage repository for exploring reusable notification delivery, templates, and multi-channel dispatch. Implementation is still in progress.
-
-<a href="https://github.com/Pratanu123/notification-engine"><img src="https://img.shields.io/badge/Explore%20repository-181717?style=for-the-badge&logo=github" alt="Explore notification engine repository" /></a>
-</details>
-
----
-
-## 🧰 Technology toolbox
-
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,go,python,react,postgres,mysql,redis,docker,aws,githubactions,jenkins" alt="PHP, Laravel, Go, Python, React, PostgreSQL, MySQL, Redis, Docker, AWS, GitHub Actions, Jenkins" />
-</p>
-
-| Area | Tools & concepts |
-|---|---|
-| Backend | PHP · Laravel · Go · Python · REST APIs · Microservices |
-| Data & messaging | PostgreSQL · MySQL · Redis · Kafka · RabbitMQ |
-| Cloud & delivery | Docker · AWS · CI/CD · GitHub Actions · Jenkins |
-| Applied AI | LLM integrations · LangChain · LangGraph · LangSmith · CrewAI · Ollama · OpenRouter · n8n |
-| Observability | Prometheus · Grafana · OpenSearch |
-
----
-
-## 🐍 Contribution activity
-
-<div align="center">
-
-<!-- Snake images are published by .github/workflows/snake.yml to the output branch. -->
+<!-- .github/workflows/snake.yml redraws the snake and publishes it to the output branch. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pratanu123/Pratanu123/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pratanu123/Pratanu123/output/github-contribution-grid-snake.svg">
-  <img alt="Animated GitHub contribution snake (available after the workflow succeeds)" src="https://raw.githubusercontent.com/Pratanu123/Pratanu123/output/github-contribution-grid-snake.svg" width="100%">
+  <img src="https://raw.githubusercontent.com/Pratanu123/Pratanu123/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating the squares of my contribution graph">
 </picture>
 
-</div>
-
-
----
-
-## 📊 GitHub activity
-
-<div align="center">
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pratanu123&theme=tokyonight" alt="GitHub profile stats">
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pratanu123&theme=tokyonight" alt="Top languages by commit">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pratanu123&theme=github_dark">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pratanu123&theme=github" alt="Stars, commits, pull requests and issues">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pratanu123&theme=github_dark">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pratanu123&theme=github" alt="Top languages by commit">
+</picture>
 <br>
-<img height="165" src="https://streak-stats.demolab.com/?user=Pratanu123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pratanu123&hide_border=true&background=0d1117&ring=f0883e&fire=f0883e&currStreakLabel=f0883e&sideLabels=d8dee4&currStreakNum=d8dee4&sideNums=d8dee4&dates=8b949e&stroke=30363d">
+  <img height="165" src="https://streak-stats.demolab.com/?user=Pratanu123&hide_border=true&background=ffffff&ring=c2410c&fire=c2410c&currStreakLabel=c2410c&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a&stroke=d0d7de" alt="Contribution streak">
+</picture>
+</p>
 
----
+## Let's connect
 
-## 🤝 Let's connect
+<a href="https://www.linkedin.com/in/pratanu-khajanchi/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a>
 
-I'm interested in backend architecture, distributed systems, Applied AI, and Forward Deployed Engineering.
-
-<a href="https://www.linkedin.com/in/pratanu-khajanchi-003aa6140/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-<a href="https://github.com/Pratanu123"><img src="https://img.shields.io/badge/GitHub-Pratanu123-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4338CA,100:0B1020&height=100&section=footer" alt="" width="100%">
-</div>
+I'm interested in backend architecture, distributed systems, applied AI and forward deployed engineering. If you are too, **[connect with me on LinkedIn](https://www.linkedin.com/in/pratanu-khajanchi/)**.
