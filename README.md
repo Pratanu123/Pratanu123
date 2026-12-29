@@ -44,6 +44,7 @@ LangGraph, FastAPI. [Try it](https://pfizer-client.vercel.app) or [see the deck]
 
 **AI**
 
+- [Elf Desk](https://github.com/Pratanu123/elf-desk-memory) is a gift planner that remembers the people on your list across chats, and forgets them when asked. The memory layer, on an FDE Academy starter. [Try it](https://elf-desk.streamlit.app/)
 - [Data quality investigator](https://github.com/Pratanu123/ai-data-quality-investigator) finds bad rows in a product catalog and suggests fixes you approve one by one. [Try it](https://pratanu-ai-data-quality-investigator.streamlit.app/)
 - [Ticket triage](https://github.com/Pratanu123/ticket-triage-rag) answers support tickets from the docs and passes the ones it isn't sure about to a person. Runs on local models.
 - [WhatsApp support bot](https://github.com/Pratanu123/whatsapp-chatbot-n8n) handles FAQs, order lookups and tickets in n8n.
